@@ -1,0 +1,8 @@
+pandas
+datasets
+sentence-transformers
+faiss-cpu
+streamlit
+jupyter
+ipykernel
+langdetect
