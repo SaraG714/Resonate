@@ -1,4 +1,4 @@
-# Resonar 🎵 (nombre provisional — cámbialo si quieres)
+# Resonate 🎵
 
 > Un recomendador de música por **lenguaje natural**: describe un *vibe* o un tema en palabras
 > ("canciones sobre desarraigo para un domingo lluvioso") y el sistema te devuelve temas
@@ -156,7 +156,7 @@ pip install pandas sentence-transformers faiss-cpu streamlit
 Estructura sugerida del repo:
 
 ```
-resonar/
+resonate/
 ├── data/                 # dataset de letras (no lo subas si es pesado; pon el link en el README)
 ├── build_index.py        # genera embeddings + índice FAISS (se corre una vez)
 ├── recommender.py        # buscar() + capa del LLM

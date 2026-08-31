@@ -1,9 +1,9 @@
-# Resonar 🎵
+# Resonate 🎵
 
 > Un recomendador de música por **lenguaje natural**: describe un *vibe* o un tema en palabras
 > y el sistema te devuelve canciones **con la explicación de por qué encajan**.
 
-Ver [RESONAR.md](RESONAR.md) para el pitch completo, la arquitectura y el plan de fases.
+Ver [RESONATE.md](RESONATE.md) para el pitch completo, la arquitectura y el plan de fases.
 
 ## Estado actual
 
@@ -30,14 +30,14 @@ pip install -r requirements.txt
 Para correr el notebook con el kernel del proyecto:
 
 ```bash
-python -m ipykernel install --user --name resonar --display-name "Python 3 (Resonar)"
+python -m ipykernel install --user --name resonate --display-name "Python 3 (Resonate)"
 jupyter notebook notebooks/01_explorar_dataset.ipynb
 ```
 
 ## Estructura
 
 ```
-resonar/
+resonate/
 ├── data/                              # dataset (no se sube; se descarga vía HF datasets)
 ├── notebooks/
 │   └── 01_explorar_dataset.ipynb      # exploración inicial (Fase 0)
