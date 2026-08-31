@@ -116,11 +116,11 @@ Con eso ya recomiendas bien. No necesitas millones.
 - [ ] Descargar dataset de letras y explorarlo en un notebook (tamaño, idiomas, nulos)
 
 ### Fase 1 — MVP en un fin de semana (esto ya se muestra)
-- [ ] Limpiar dataset (quitar duplicados, letras vacías)
-- [ ] Generar embeddings de cada canción (letra + `artist`/`title`)
-- [ ] Construir índice FAISS y guardarlo en disco
-- [ ] Función `buscar(query, k)` → top-k canciones por similitud semántica
-- [ ] Streamlit mínimo: caja de texto → resultados
+- [x] Limpiar dataset (quitar duplicados, letras vacías)
+- [x] Generar embeddings de cada canción (letra + `artist`/`title`)
+- [x] Construir índice FAISS y guardarlo en disco
+- [x] Función `buscar(query, k)` → top-k canciones por similitud semántica
+- [x] Streamlit mínimo: caja de texto → resultados
 - ✅ **Hito:** ya recomienda por significado, aunque todavía sin explicaciones del LLM.
   Esto ya es mostrable a un profe.
 

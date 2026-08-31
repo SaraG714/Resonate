@@ -8,9 +8,16 @@ Ver [RESONATE.md](RESONATE.md) para el pitch completo, la arquitectura y el plan
 ## Estado actual
 
 - ✅ Fase 0 — Setup: entorno, dependencias, dataset elegido y explorado.
-- ⬜ Fase 1 — MVP (búsqueda semántica + Streamlit).
+- ✅ Fase 1 — MVP: `build_index.py` (limpieza + embeddings + FAISS), `recommender.buscar()`, `app.py` (Streamlit).
 - ⬜ Fase 2 — Capa GenAI (LLM re-rank + explicación).
 - ⬜ Fase 3 — Pulido y deploy.
+
+## Correr la demo
+
+```bash
+python build_index.py   # una vez: genera data/songs_clean.parquet y faiss_index/resonate.index
+streamlit run app.py
+```
 
 ## Dataset
 
